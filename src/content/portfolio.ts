@@ -130,15 +130,6 @@ export const skills: SkillGroup[] = [
 
 export const projects: Project[] = [
   {
-    title: "SchoolFlow",
-    description: "Plateforme centralisée de gestion administrative et pédagogique pour les établissements scolaires.",
-    tags: ["SaaS", "Next.js", "Éducation", "Tailwind CSS", "TypeScript"],
-    live: "https://schoolflow-three.vercel.app",
-    github: "#",
-    image: null,
-    alt: "Plateforme SchoolFlow",
-  },
-  {
     title: "WellSteven",
     description: "Site vitrine institutionnel pour un cabinet d'expertise comptable et de conseil financier.",
     tags: ["Site Vitrine", "Corporate", "Next.js", "TypeScript"],
@@ -146,6 +137,15 @@ export const projects: Project[] = [
     github: "#",
     image: null,
     alt: "Site WellSteven",
+  },
+  {
+    title: "SchoolFlow",
+    description: "Plateforme centralisée de gestion administrative et pédagogique pour les établissements scolaires.",
+    tags: ["SaaS", "Next.js", "Éducation", "Tailwind CSS", "TypeScript"],
+    live: "https://schoolflow-three.vercel.app",
+    github: "#",
+    image: null,
+    alt: "Plateforme SchoolFlow",
   },
   {
     title: "Aure-a",
@@ -175,15 +175,6 @@ export const projects: Project[] = [
     alt: "Site CEFORA Formation",
   },
   {
-    title: "Griot",
-    description: "Plateforme SaaS de génération de chansons à partir de textes.",
-    tags: ["SaaS", "Next.js", "AI", "Tailwind CSS", "TypeScript"],
-    live: "https://griot-six.vercel.app/",
-    github: "#",
-    image: null,
-    alt: "Plateforme Griot",
-  },
-  {
     title: "Petits Savants",
     description: "Site e-commerce de présentation de cahiers d'activités pour enfants.",
     tags: ["Éducation", "Next.js", "Tailwind CSS", "TypeScript"],
@@ -193,15 +184,6 @@ export const projects: Project[] = [
     alt: "Projet Petits Savants",
   },
   {
-    title: "CamionGo",
-    description: "Plateforme de mise en relation et de gestion logistique pour le transport de marchandises.",
-    tags: ["SaaS", "Next.js", "React", "Tailwind CSS", "TypeScript"],
-    live: "https://camion-go.vercel.app/",
-    github: "#",
-    image: null,
-    alt: "Plateforme CamionGo",
-  },
-  {
     title: "Immo-Benin",
     description: "Plateforme immobilière facilitant la recherche, la publication et la gestion de biens au Bénin.",
     tags: ["SaaS", "Immobilier", "Next.js", "Tailwind CSS", "TypeScript"],
@@ -209,33 +191,6 @@ export const projects: Project[] = [
     github: "#",
     image: null,
     alt: "Plateforme Immo-Benin",
-  },
-  {
-    title: "Allô-Bénin",
-    description: "Service en ligne et annuaire interactif pour la mise en relation avec des professionnels locaux.",
-    tags: ["SaaS", "Next.js", "Services", "Tailwind CSS", "TypeScript"],
-    live: "https://antoinettaams-benin-allo.vercel.app/",
-    github: "#",
-    image: null,
-    alt: "Plateforme Allô-Bénin",
-  },
-  {
-    title: "Sav-Ads",
-    description: "Solution SaaS dédiée à la gestion, l'analyse et l'optimisation des performances publicitaires.",
-    tags: ["SaaS", "Marketing", "Dashboard", "Next.js", "TypeScript"],
-    live: "https://savads.vercel.app",
-    github: "#",
-    image: null,
-    alt: "Plateforme Sav-Ads",
-  },
-  {
-    title: "Café Antoine",
-    description: "Site web élégant et immersif conçu pour valoriser les services et l'ambiance du restaurant Café Antoine.",
-    tags: ["Site Vitrine", "Next.js", "Tailwind CSS", "TypeScript"],
-    live: "https://caf-antoine-woad.vercel.app/",
-    github: "#",
-    image: null,
-    alt: "Site Café Antoine",
   },
   {
     title: "Ferme Saveur & Nature",
